@@ -1,0 +1,6 @@
+{
+  "name": "delicado-presupuestos",
+  "private": true,
+  "description": "App de presupuestos de Delicado Rental (Vercel + Upstash Redis)",
+  "engines": { "node": ">=18" }
+}
